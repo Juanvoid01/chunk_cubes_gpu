@@ -1,0 +1,11 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/chunk_cubes_gpu.dir/src/main.cpp.o: dyndep
+
+build CMakeFiles/chunk_cubes_gpu.dir/src/app/app.cpp.o: dyndep
+
+build CMakeFiles/chunk_cubes_gpu.dir/src/renderer/renderer.cpp.o: dyndep
+
+build CMakeFiles/chunk_cubes_gpu.dir/src/logic/logic.cpp.o: dyndep
+
+build CMakeFiles/chunk_cubes_gpu.dir/src/logic/camera.cpp.o: dyndep
+

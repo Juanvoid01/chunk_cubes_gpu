@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/juan/workspace/chunk_cubes_gpu/build",
+  "command": "clang++ -I/home/juan/workspace/chunk_cubes_gpu/external -I/home/juan/workspace/chunk_cubes_gpu/include/app -I/home/juan/workspace/chunk_cubes_gpu/include/renderer -I/home/juan/workspace/chunk_cubes_gpu/include/logic -g -std=gnu++20 -Wall -Wextra -Wpedantic -Wshadow -Wnon-virtual-dtor -Wunused -Woverloaded-virtual -g -O0 -fno-omit-frame-pointer -Wconversion -Wdouble-promotion -Wnull-dereference -Wformat=2 -Wcast-align -Wmissing-noreturn @CMakeFiles/chunk_cubes_gpu.dir/src/main.cpp.o.modmap -o CMakeFiles/chunk_cubes_gpu.dir/src/main.cpp.o -c /home/juan/workspace/chunk_cubes_gpu/src/main.cpp",
+  "file": "/home/juan/workspace/chunk_cubes_gpu/src/main.cpp",
+  "output": "CMakeFiles/chunk_cubes_gpu.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/juan/workspace/chunk_cubes_gpu/build",
+  "command": "clang++ -I/home/juan/workspace/chunk_cubes_gpu/external -I/home/juan/workspace/chunk_cubes_gpu/include/app -I/home/juan/workspace/chunk_cubes_gpu/include/renderer -I/home/juan/workspace/chunk_cubes_gpu/include/logic -g -std=gnu++20 -Wall -Wextra -Wpedantic -Wshadow -Wnon-virtual-dtor -Wunused -Woverloaded-virtual -g -O0 -fno-omit-frame-pointer -Wconversion -Wdouble-promotion -Wnull-dereference -Wformat=2 -Wcast-align -Wmissing-noreturn @CMakeFiles/chunk_cubes_gpu.dir/src/app/app.cpp.o.modmap -o CMakeFiles/chunk_cubes_gpu.dir/src/app/app.cpp.o -c /home/juan/workspace/chunk_cubes_gpu/src/app/app.cpp",
+  "file": "/home/juan/workspace/chunk_cubes_gpu/src/app/app.cpp",
+  "output": "CMakeFiles/chunk_cubes_gpu.dir/src/app/app.cpp.o"
+},
+{
+  "directory": "/home/juan/workspace/chunk_cubes_gpu/build",
+  "command": "clang++ -I/home/juan/workspace/chunk_cubes_gpu/external -I/home/juan/workspace/chunk_cubes_gpu/include/app -I/home/juan/workspace/chunk_cubes_gpu/include/renderer -I/home/juan/workspace/chunk_cubes_gpu/include/logic -g -std=gnu++20 -Wall -Wextra -Wpedantic -Wshadow -Wnon-virtual-dtor -Wunused -Woverloaded-virtual -g -O0 -fno-omit-frame-pointer -Wconversion -Wdouble-promotion -Wnull-dereference -Wformat=2 -Wcast-align -Wmissing-noreturn @CMakeFiles/chunk_cubes_gpu.dir/src/renderer/renderer.cpp.o.modmap -o CMakeFiles/chunk_cubes_gpu.dir/src/renderer/renderer.cpp.o -c /home/juan/workspace/chunk_cubes_gpu/src/renderer/renderer.cpp",
+  "file": "/home/juan/workspace/chunk_cubes_gpu/src/renderer/renderer.cpp",
+  "output": "CMakeFiles/chunk_cubes_gpu.dir/src/renderer/renderer.cpp.o"
+},
+{
+  "directory": "/home/juan/workspace/chunk_cubes_gpu/build",
+  "command": "clang++ -I/home/juan/workspace/chunk_cubes_gpu/external -I/home/juan/workspace/chunk_cubes_gpu/include/app -I/home/juan/workspace/chunk_cubes_gpu/include/renderer -I/home/juan/workspace/chunk_cubes_gpu/include/logic -g -std=gnu++20 -Wall -Wextra -Wpedantic -Wshadow -Wnon-virtual-dtor -Wunused -Woverloaded-virtual -g -O0 -fno-omit-frame-pointer -Wconversion -Wdouble-promotion -Wnull-dereference -Wformat=2 -Wcast-align -Wmissing-noreturn @CMakeFiles/chunk_cubes_gpu.dir/src/logic/logic.cpp.o.modmap -o CMakeFiles/chunk_cubes_gpu.dir/src/logic/logic.cpp.o -c /home/juan/workspace/chunk_cubes_gpu/src/logic/logic.cpp",
+  "file": "/home/juan/workspace/chunk_cubes_gpu/src/logic/logic.cpp",
+  "output": "CMakeFiles/chunk_cubes_gpu.dir/src/logic/logic.cpp.o"
+},
+{
+  "directory": "/home/juan/workspace/chunk_cubes_gpu/build",
+  "command": "clang++ -I/home/juan/workspace/chunk_cubes_gpu/external -I/home/juan/workspace/chunk_cubes_gpu/include/app -I/home/juan/workspace/chunk_cubes_gpu/include/renderer -I/home/juan/workspace/chunk_cubes_gpu/include/logic -g -std=gnu++20 -Wall -Wextra -Wpedantic -Wshadow -Wnon-virtual-dtor -Wunused -Woverloaded-virtual -g -O0 -fno-omit-frame-pointer -Wconversion -Wdouble-promotion -Wnull-dereference -Wformat=2 -Wcast-align -Wmissing-noreturn @CMakeFiles/chunk_cubes_gpu.dir/src/logic/camera.cpp.o.modmap -o CMakeFiles/chunk_cubes_gpu.dir/src/logic/camera.cpp.o -c /home/juan/workspace/chunk_cubes_gpu/src/logic/camera.cpp",
+  "file": "/home/juan/workspace/chunk_cubes_gpu/src/logic/camera.cpp",
+  "output": "CMakeFiles/chunk_cubes_gpu.dir/src/logic/camera.cpp.o"
+}
+]

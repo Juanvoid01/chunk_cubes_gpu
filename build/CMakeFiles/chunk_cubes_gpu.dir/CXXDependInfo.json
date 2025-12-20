@@ -1,0 +1,24 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "Clang",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"dir-cur-bld" : "/home/juan/workspace/chunk_cubes_gpu/build",
+	"dir-cur-src" : "/home/juan/workspace/chunk_cubes_gpu",
+	"dir-top-bld" : "/home/juan/workspace/chunk_cubes_gpu/build",
+	"dir-top-src" : "/home/juan/workspace/chunk_cubes_gpu",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"/home/juan/workspace/chunk_cubes_gpu/external",
+		"/home/juan/workspace/chunk_cubes_gpu/include/app",
+		"/home/juan/workspace/chunk_cubes_gpu/include/renderer",
+		"/home/juan/workspace/chunk_cubes_gpu/include/logic"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "/home/juan/workspace/chunk_cubes_gpu/build/CMakeFiles/chunk_cubes_gpu.dir"
+}

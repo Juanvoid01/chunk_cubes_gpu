@@ -1,0 +1,9 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/chunk_cubes_gpu.dir/src/app/app.cpp.o"
+    }
+  ],
+  "version": 1
+}
